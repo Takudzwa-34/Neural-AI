@@ -1,0 +1,8 @@
+{
+  "name": "Copy of Adaptive AI Python Tutor",
+  "description": "An intelligent programming mentor that adapts its teaching strategy based on your code, facial expressions, and audio cues.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
